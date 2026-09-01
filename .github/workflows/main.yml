@@ -20,4 +20,4 @@ jobs:
       - name: Build database
         run: python scripts/build_database.py
       - name: Run tests
-        run: pytest
+        run: python -m pytest
